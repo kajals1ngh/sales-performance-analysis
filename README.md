@@ -65,7 +65,7 @@ Excel (cleaning, pivot tables) | SQL (data extraction and aggregation) | Tableau
 
 ## Dashboard
 
-[https://public.tableau.com/app/profile/kajal.singh1227/viz/MainCraftstask1Dashboard/Dashboard1]
+[View the live dashboard on Tableau Public](https://public.tableau.com/app/profile/kajal.singh1227/viz/MainCraftstask1Dashboard/Dashboard1)
 
 ![Dashboard](dashboard.png)
 
@@ -76,4 +76,4 @@ Excel (cleaning, pivot tables) | SQL (data extraction and aggregation) | Tableau
 
 ## Author
 
-Kajal Singh | [LinkedIn] https://www.linkedin.com/in/kajal-singh-111a06220/
+Kajal Singh | [LinkedIn](https://www.linkedin.com/in/kajal-singh-111a06220/)
