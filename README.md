@@ -65,7 +65,7 @@ Excel (cleaning, pivot tables) | SQL (data extraction and aggregation) | Tableau
 
 ## Dashboard
 
-[Add your Tableau Public link here]
+[https://public.tableau.com/app/profile/kajal.singh1227/viz/MainCraftstask1Dashboard/Dashboard1]
 
 ![Dashboard](dashboard.png)
 
