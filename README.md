@@ -74,6 +74,19 @@ Excel (cleaning, pivot tables) | SQL (data extraction and aggregation) | Tableau
 - This is a guided practice task on a public dataset, not company data.
 - The dataset has no cost field beyond profit, so the causes of losses are not proven.
 
+
+## Part 2: Multi-table SQL analysis and KPI dashboard
+
+Extends the analysis with two related tables (orders and customers) joined in MySQL, calculated KPIs, a customer segment comparison, and an interactive Tableau dashboard. All files are in the `Task2/` folder.
+
+- Headline KPIs: $2.30M sales, $286K profit (12.47% margin), 793 customers, 5,009 orders, $458.56 average order value.
+- Consumer is the largest segment (50.6% of sales, 46.8% of profit); Corporate customers spend the most each ($2,992); Home Office has the highest margin (14.05%).
+- Discounts above 20% average a loss (-$97.24 per order line, -$135K in total).
+
+[View the interactive Tableau dashboard](https://public.tableau.com/views/KPI_Dashboard_17982898115340/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[Read the full report (PDF)](Task2/Report/Superstore_Business_Performance_Report-Task 2.pdf)
+
+
 ## Author
 
 Kajal Singh | [LinkedIn](https://www.linkedin.com/in/kajal-singh-111a06220/)
