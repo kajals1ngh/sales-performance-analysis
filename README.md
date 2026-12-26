@@ -84,7 +84,7 @@ Extends the analysis with two related tables (orders and customers) joined in My
 - Discounts above 20% average a loss (-$97.24 per order line, -$135K in total).
 
 [View the interactive Tableau dashboard](https://public.tableau.com/views/KPI_Dashboard_17982898115340/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-[Read the full report (PDF)](Task2/Report/Superstore_Business_Performance_Report-Task 2.pdf)
+[Read the full report (PDF)](Task2/Report/Superstore_Business_Performance_Report-Task2.pdf)
 
 
 ## Author
